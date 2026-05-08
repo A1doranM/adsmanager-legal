@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — AdsManager</title>
+    <style>
+:root {
+    color-scheme: light dark;
+    --bg: #0b1220;
+    --surface: #131a2a;
+    --border: rgba(255,255,255,0.08);
+    --fg: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #60a5fa;
+}
+@media (prefers-color-scheme: light) {
+    :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --fg: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+    }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--fg);
+    font-size: 15px; line-height: 1.7;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }
+article {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+}
+h1 { font-size: 1.75rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 36px 0 8px; }
+.last-updated { color: var(--muted); font-size: 0.85rem; }
+section p { margin: 8px 0; }
+ul { padding-left: 22px; margin: 8px 0; color: var(--muted); }
+li { margin: 6px 0; }
+li.data > p:first-child { color: var(--fg); font-weight: 600; margin: 0 0 2px; }
+li.data > p:last-child { margin: 0; color: var(--muted); }
+.contact { margin-top: 16px; font-weight: 600; }
+.lang-switch { font-size: 0.85rem; margin-bottom: 24px; color: var(--muted); }
+.lang-switch a { margin: 0 4px; }
+header.page { margin-bottom: 24px; }
+</style>
+</head>
+<body>
+<main>
+    <p class="lang-switch">
+        <a href="index.html">← Home</a>
+        · <a href="privacy.html">Українська</a>
+    </p>
+    <article>
+        <header class="page">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last updated: 2026-05-08</p>
+        </header>
+        <section><h2>1. Who we are</h2><p>AdsManager (the "Service") is operated by Mariia Ivanenko, a self-employed entrepreneur (ФОП Іваненко Марія) registered in Ukraine. The Service is a web application that helps Meta Ads buyers analyze advertising performance, generate optimization hypotheses, and execute approved actions on their own ad accounts. We are the data controller for the personal data described in this policy.</p></section>
+<section><h2>2. Data we collect</h2><p>We collect only the data we need to deliver the Service. We do not buy or sell personal data, we do not use it to train AI models on behalf of third parties, and we do not use it for advertising other than serving the analyses you ask for inside the application.</p><ul><li class="data"><p>Account data</p><p>Email address (from Google or Meta sign-in), display name, and a unique identifier we issue. We never receive or store your Google / Meta password — authentication happens at those providers and we only receive a verified token in return.</p></li><li class="data"><p>Meta access tokens and identity</p><p>If you sign in with Meta or connect Meta from Settings, we receive a long-lived access token tied to your Meta identity, the granted permission scopes (e.g. ads_read), token-expiry metadata, and your Meta user id and (if granted) display name and verified email. The token is encrypted at rest with Fernet symmetric encryption before being written to our database. We use it solely to call the Meta Graph API on your behalf for the ad accounts you have explicitly bound to a project.</p></li><li class="data"><p>Ad performance data</p><p>Metrics, campaign / ad set / ad metadata, delivery status, and creative descriptions that we read from the Meta Graph API in order to render dashboards, run analyses, and produce reports inside the application. This data is scoped to ad accounts you yourself control and have bound to one of your projects.</p></li><li class="data"><p>Application activity</p><p>Projects, hypotheses, manual requests ("proposals"), and actions you create inside the app, plus diagnostic logs (request IDs, error messages, timestamps) used for reliability. Logs do not include raw access tokens.</p></li><li class="data"><p>Browser storage</p><p>We use the browser's localStorage to keep your AdsManager JWT session token and your interface preferences (language, panel widths). We do not set tracking cookies and we do not use third-party analytics.</p></li></ul></section>
+<section><h2>3. Why we use the data and the legal basis</h2><p>We process personal data on three legal bases. (a) Contract — to authenticate you, render your dashboards and reports, and execute the actions you have approved. (b) Legitimate interest — to keep the Service reliable through diagnostic logs and to prevent abuse. (c) Consent — for any processing that goes beyond the above (you can withdraw consent at any time by disconnecting Meta or deleting your account).</p></section>
+<section><h2>4. Sub-processors</h2><p>To run the Service we rely on the following sub-processors. Each operates under its own privacy policy, linked here:</p><ul><li>Meta Platforms, Ireland Ltd. — Graph API and OAuth identity provider. https://www.facebook.com/privacy/policy/</li><li>Google LLC — sign-in identity provider only (Google ID token verification). https://policies.google.com/privacy</li><li>Anthropic, PBC — the Claude AI model that produces analyses and recommendations from data you submit. Anthropic does not retain prompts to train its models. https://www.anthropic.com/privacy</li><li>PostgreSQL is currently hosted on the developer's own infrastructure in Ukraine (no third-party managed database provider). When we move to a managed provider we will update this list and notify users.</li></ul></section>
+<section><h2>5. International transfers</h2><p>Your account and ad data are stored on infrastructure located in Ukraine. When you call Meta or Google, those API calls reach those providers' servers (typically the EU and the United States) under their respective privacy policies. AI analysis is performed by Anthropic in the United States; transfers rely on the European Commission's Standard Contractual Clauses where applicable. By using the Service you acknowledge these transfers.</p></section>
+<section><h2>6. Retention</h2><p>Account and project data are kept for as long as your account is active. Encrypted Meta access tokens are kept only while the connection is active — disconnecting Meta clears the token immediately. Diagnostic logs are kept for 30 days. You can request earlier deletion at any time (see §8).</p></section>
+<section><h2>7. Your rights</h2><p>Under the Ukrainian Law "On Personal Data Protection" and, where applicable, the EU GDPR, you have the right to:</p><ul><li>Access — receive a copy of the personal data we hold about you.</li><li>Rectification — correct inaccurate or incomplete data.</li><li>Erasure — request deletion of your account and all associated data (see §8).</li><li>Portability — receive your data in a machine-readable format and transfer it elsewhere.</li><li>Restriction or objection — limit or stop the processing of your data on grounds set out by GDPR Articles 18 and 21.</li><li>Withdraw consent — at any time, without affecting prior lawful processing.</li><li>Lodge a complaint — with the Ukrainian Ombudsman's office or, if you are an EU resident, with your local supervisory authority.</li></ul><p>To exercise any of these rights, write to the contact email below. We respond within 30 days.</p></section>
+<section><h2>8. Data deletion</h2><p>You can disconnect Meta at any time from Settings → Connections — this immediately revokes our token and stops further data collection from the Meta Graph API. To delete your account and all associated data — projects, runs, reports, hypotheses, actions, cached Meta data, and diagnostic logs — send a request with the subject line "Delete my account" to the contact email below. We will execute the deletion within 30 days and confirm by email. This URL also serves as the User Data Deletion Instructions URL required by the Meta Platform Terms.</p></section>
+<section><h2>9. Security</h2><p>Meta access tokens are encrypted at rest with Fernet (AES-128 CBC + HMAC SHA-256). All network traffic is served over HTTPS. Authentication uses short-lived JWTs invalidated on sign-out. Access to the production database is restricted to the developer and uses TLS in transit. We log only what is necessary for reliability and never log raw tokens or payment information.</p></section>
+<section><h2>10. Data breach notification</h2><p>If we become aware of a personal data breach that is likely to result in a risk to your rights and freedoms, we will notify you and the relevant supervisory authority within 72 hours of becoming aware of the breach, as required by GDPR Article 33–34 and the Ukrainian Law on Personal Data Protection.</p></section>
+<section><h2>11. Children</h2><p>The Service is not directed to children under 16, and we do not knowingly collect personal data from anyone under 16. If you believe we have inadvertently received such data, contact us and we will delete it promptly.</p></section>
+<section><h2>12. Changes to this policy</h2><p>We may update this policy as the Service evolves. The "Last updated" date at the top of this page reflects the most recent revision. Material changes will be communicated by email and via an in-app banner at least 14 days before they take effect. Continued use of the Service after the effective date constitutes acceptance of the updated policy.</p></section>
+<section><h2>13. Compliance with the Meta Platform Terms</h2><p>We process Meta data in accordance with the Meta Platform Terms and Developer Policies. Specifically: we use Meta data only to deliver the features described in this policy, we do not transfer Meta data to data brokers or advertising networks, and we delete Meta data on user request and on disconnection of the Meta connection.</p></section>
+<section><h2>Contact</h2><p>Data controller: ФОП Іваненко Марія, Ukraine. For privacy questions, deletion requests, and rights requests:</p><p class="contact"><a href="mailto:marii.morre98@gmail.com">marii.morre98@gmail.com</a></p></section>
+    </article>
+</main>
+</body>
+</html>
